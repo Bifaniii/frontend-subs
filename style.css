@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    background: #000632;
+    background-image: url('./assets/background-desktop.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 100dvh;
+}
+
+section.presentation .quadro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+    color: #fff;
+}
+
+section.presentation h1 {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 1;
+    color: #fff;
+}
+
+section.presentation p {
+    font-family: 'Figtree', sans-serif;
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #fff;
+    width: 100%;
+    max-width: 400px;
+    margin-bottom: 1.2cm;
+}
+
+.divisor {
+    position: fixed;
+    bottom: 0;
+    left: 50%;          /* centraliza horizontalmente */
+    transform: translateX(-50%);
+    width: 100%;
+}
+
+.gerenciar-button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 15px; /* arredondamento padrão */
+    background: #2F28F5;
+    cursor: pointer;
+    width: 170px;
+    height: 45px;
+    display: block;
+    color: #FFFF;
+    font-size: 14px;
+    font-family: 'Figtree', sans-serif;
+    box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+    
+}
+
+.gerenciar-button:hover {
+    transform: translateY(-10px);
+    box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+}
+.gerenciar-button:active {
+  transform: translateY(-3px);
+  transition-duration: 140ms;
+}
+
