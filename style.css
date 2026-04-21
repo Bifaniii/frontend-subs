@@ -75,6 +75,6 @@ section.presentation p {
 }
 .gerenciar-button:active {
   transform: translateY(-3px);
-  transition-duration: 140ms;
+  transition-duration: 300ms;
 }
 
